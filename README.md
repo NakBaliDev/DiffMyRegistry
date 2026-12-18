@@ -13,13 +13,13 @@ DiffMyRegistry helps you identify exactly what has been altered in the registry 
 ## Screenshots
 
 ### Main
-![Main](screenshots/screenshots1.png)
+![Main](screenshot/screenshots1.png)
 
 ### Snapshot Creation
-![Snapshot Creation](screenshots/screenshots2.png)
+![Snapshot Creation](screenshot/screenshots2.png)
 
 ### Comparison Results
-![Comparison Results](screenshots/screenshots3.png)
+![Comparison Results](screenshot/screenshots3.png)
 
 ## Key Features
 
