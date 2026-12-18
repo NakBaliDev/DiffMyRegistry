@@ -13,7 +13,7 @@ DiffMyRegistry helps you identify exactly what has been altered in the registry 
 ## Screenshots
 
 ### Main
-![Main](blob/main/screenshot/screenshot1.PNG)
+![Main](/screenshot/screenshot1.PNG)
 
 ### Snapshot Creation
 ![Snapshot Creation](screenshot/screenshots2.PNG)
