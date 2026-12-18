@@ -10,6 +10,17 @@ DiffMyRegistry helps you identify exactly what has been altered in the registry 
 > [Releases](../../releases) page and the
 > [official website](https://www.devatakom.web.id/diffmyregistry/).
 
+## Screenshots
+
+### Main
+![Main](screenshots/screenshots1.png)
+
+### Snapshot Creation
+![Snapshot Creation](screenshots/screenshots2.png)
+
+### Comparison Results
+![Comparison Results](screenshots/screenshots3.png)
+
 ## Key Features
 
 ### Flexible Snapshot Creation
