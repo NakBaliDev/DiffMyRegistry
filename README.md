@@ -16,10 +16,10 @@ DiffMyRegistry helps you identify exactly what has been altered in the registry 
 ![Main](/screenshot/screenshot1.PNG)
 
 ### Snapshot Creation
-![Snapshot Creation](screenshot/screenshots2.PNG)
+![Snapshot Creation](/screenshot/screenshots2.PNG)
 
 ### Comparison Results
-![Comparison Results](screenshot/screenshots3.PNG)
+![Comparison Results](/screenshot/screenshots3.PNG)
 
 ## Key Features
 
