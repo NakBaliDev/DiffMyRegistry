@@ -110,7 +110,7 @@ I am currently developing this project on a PC with an **Intel Pentium Dual E218
   </a>
 </p>
 
-Not able to donate? Giving this repo a ⭐ star, reporting bugs, sharing feedback, or contributing code helps just as much. Thank you for your support!
+Not able to donate? Giving this repo a ⭐ star, reporting bugs, sharing feedback. Thank you for your support!
 
 ## Disclaimer
 
