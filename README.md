@@ -95,6 +95,23 @@ distribution.
 Found a bug or have a suggestion? Please open an
 [issue](../../issues) in this repository.
 
+## Donate
+
+If you find this project helpful and would like to support its continued development, consider buying me a coffee or making a donation via Ko-fi or PayPal.
+
+I am currently developing this project on a PC with an **Intel Pentium Dual E2180 @ 2.00 GHz** and **4 GB RAM**, which severely limits resources for building and testing across different platforms. Every contribution goes directly toward upgrading to a new PC so I can develop faster, run proper multi-platform tests, and keep maintaining this project reliably.
+
+<p align="left">
+  <a href="[https://ko-fi.com/putudedy]">
+    <img src="https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
+  </a>
+  <a href="https://paypal.me/DedyAstra">
+    <img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" />
+  </a>
+</p>
+
+Not able to donate? Giving this repo a ⭐ star, reporting bugs, sharing feedback, or contributing code helps just as much. Thank you for your support!
+
 ## Disclaimer
 
 Modifying the registry can cause system instability. DiffMyRegistry is intended for monitoring and analysis; always back up your registry before making any changes based on its results.
